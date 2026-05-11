@@ -10,7 +10,6 @@ wheels/
 .venv
 
 # Environment
-.env
 
 # Editors / OS
 .idea/
@@ -27,3 +26,6 @@ temp_interactive_push.bat
 
 docker-compose.yml
 signup-login-flow.md
+branch_structure.json
+config.bat
+node_modules
